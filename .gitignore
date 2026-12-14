@@ -1,0 +1,9 @@
+*.workspace
+Project Backups/
+* [[]Autosaved[]].pdsprj
+*.bak
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
+.env
